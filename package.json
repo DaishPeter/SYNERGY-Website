@@ -1,0 +1,25 @@
+{
+  "name": "synergy-website",
+  "version": "1.0.0",
+  "description": "This is an 11ty website for synergy, to be hosted on netlify",
+  "main": "index.js",
+ "scripts": {
+  "dev": "npx @11ty/eleventy --serve",
+  "build": "npx @11ty/eleventy"
+},
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DaishPeter/SYNERGY-Website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DaishPeter/SYNERGY-Website/issues"
+  },
+  "homepage": "https://github.com/DaishPeter/SYNERGY-Website#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.5"
+  }
+}

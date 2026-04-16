@@ -1,0 +1,16 @@
+{% extends "base.njk" %}
+
+{% block content %}
+<article class="person">
+  <h2>{{ name }}</h2>
+  <p><strong>Role:</strong> {{ role }}</p>
+
+  {% if email %}
+  <p><strong>Email:</strong> <a href="mailto:{{ email }}">{{ email }}</a></p>
+  {% endif %}
+
+  <div class="bio">
+    {{ content | safe }}
+  </div>
+</article>
+{% endblock %}

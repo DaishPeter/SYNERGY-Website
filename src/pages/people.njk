@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: People
+---
+
+<h2>People</h2>
+
+<ul>
+{% for person in collections.people %}
+  <li>
+    <strong>{{ person.data.name }}</strong> — {{ person.data.role }}
+  </li>
+{% endfor %}
+</ul>
